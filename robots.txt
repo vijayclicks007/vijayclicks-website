@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vijayclicksus.com/sitemap.xml
