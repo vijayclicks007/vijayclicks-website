@@ -1,0 +1,90 @@
+media:
+  input: public/uploads
+  output: /uploads
+
+content:
+  - name: site_settings
+    label: Website settings
+    type: file
+    path: content/site.json
+    fields:
+      - name: brand
+        label: Brand name
+        type: string
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: eyebrow
+        label: Small hero label
+        type: string
+      - name: heroTitle
+        label: Main headline
+        type: text
+      - name: heroText
+        label: Hero introduction
+        type: text
+      - name: heroImage
+        label: Hero image
+        type: image
+      - name: aboutTitle
+        label: About heading
+        type: string
+      - name: aboutText
+        label: About description
+        type: text
+      - name: aboutImage
+        label: About image
+        type: image
+      - name: serviceIntro
+        label: Services introduction
+        type: text
+      - name: contactTitle
+        label: Contact heading
+        type: string
+      - name: contactText
+        label: Contact introduction
+        type: text
+      - name: email
+        label: Contact email
+        type: string
+      - name: phone
+        label: Phone
+        type: string
+      - name: location
+        label: Location
+        type: string
+      - name: instagram
+        label: Instagram URL
+        type: string
+      - name: copyright
+        label: Copyright line
+        type: string
+
+  - name: portfolio
+    label: Portfolio photographs
+    type: file
+    path: content/portfolio.json
+    fields:
+      - name: items
+        label: Portfolio items
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Project title
+            type: string
+          - name: category
+            label: Category
+            type: string
+          - name: description
+            label: Short description
+            type: text
+          - name: image
+            label: Photograph
+            type: image
+          - name: alt
+            label: Image description
+            type: string
+          - name: featured
+            label: Show on homepage
+            type: boolean
